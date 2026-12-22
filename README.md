@@ -16,4 +16,4 @@ Python, SQL, PostgreSQL, Git, GitHub and VS Code.
 
 ## My goal
 
-I'm working toward a remote data engineering or software development internship starting around April or May 2027. Next, I plan to learn data processing and ETL pipelines.
+I'm working toward a remote data engineering or software development internship starting around 2027. Next, I plan to learn data processing and ETL pipelines.
