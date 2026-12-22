@@ -1,36 +1,19 @@
-# Altaf Ladaf
+# Hi, I'm Altaf Ladaf
 
-**Computer Science Undergraduate · Aspiring Data Engineer**
+I'm a B.Sc. Computer Science student interested in data engineering. Right now, I'm learning Python, SQL and PostgreSQL through projects and daily practice.
 
-I am a B.Sc. Computer Science student building a foundation in data engineering through practical projects, clean code, and consistent hands-on learning.
+## What I'm working on
 
-## Technical skills
+[Project Udaan](https://github.com/Altafladaf498/Project-Udaan) is my 90-day learning journey. I keep my projects, practice files and notes in day-wise folders.
 
-| Area | Tools and concepts |
-| :--- | :--- |
-| Programming | Python, functions, input validation |
-| Databases | PostgreSQL, SQL, relational database design |
-| Version control | Git, GitHub |
-| Development | VS Code, PowerShell |
+- [Day 01 - Student Marks Analyzer](https://github.com/Altafladaf498/Project-Udaan/tree/main/Day-01): Python programming and input validation.
+- [Day 02 - Student Management Database](https://github.com/Altafladaf498/Project-Udaan/tree/main/Day-02): Database creation and SQL queries.
+- [Day 05 - SQL Practice](https://github.com/Altafladaf498/Project-Udaan/tree/main/Day-05): Table relationships, constraints and queries.
 
-## Featured projects
+## Skills and tools
 
-| Project | What it demonstrates |
-| :--- | :--- |
-| [Student Marks Analyzer](https://github.com/Altafladaf498/Project-Udaan) | Python console application that validates marks, calculates results, and generates a student performance report. |
-| [Student Management Database](https://github.com/Altafladaf498/Udaan-Day-02) | PostgreSQL project with relational tables, data manipulation, integrity constraints, and SQL queries. |
+Python, SQL, PostgreSQL, Git, GitHub and VS Code.
 
-## Project Udaan
+## My goal
 
-A structured 90-day journey from programming and database fundamentals toward data engineering.
-
-- **Current focus:** Python, SQL, relational databases, and Git.
-- **Next milestones:** Data validation, CSV processing, ETL pipelines, and automated data workflows.
-- **Goal:** Build reproducible, well-documented data projects and prepare for a data or software engineering internship.
-
-## Opportunities
-
-Interested in remote internship opportunities in data engineering, SQL, Python, and related software development roles starting April–May 2027.
-
----
-*Learning by building.*
+I'm working toward a remote data engineering or software development internship starting around April or May 2027. Next, I plan to learn data processing and ETL pipelines.
